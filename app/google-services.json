@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "720611753156",
+    "project_id": "eventmanage-7f7dc",
+    "storage_bucket": "eventmanage-7f7dc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:720611753156:android:2f557210107674b3851d91",
+        "android_client_info": {
+          "package_name": "com.spark.eventmanage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEJonAy6Iwn66Uwot1TuV2zAnfnrxZo-U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
